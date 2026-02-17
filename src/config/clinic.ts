@@ -1,307 +1,335 @@
 export const clinic = {
-  // === IDENTIDAD ===
-  name: "Centro Estética CyM",
-  logo: "/images/logo.jpg" as string | null,
-  tagline: "Tu Centro de Belleza en Puertollano",
-  description: "Centro Estética CyM es un centro de belleza integral en Puertollano especializado en micropigmentación, microblading, depilación láser y tratamientos faciales. Profesionales cualificados para realzar tu belleza natural.",
-
-  // === PALETA (Elegante/Spa) ===
+  name: "Roberto Martínez Fisioterapia",
+  logo: "/images/logo.png",
+  tagline: "Fisioterapia experta en Navarra que recupera tu movilidad",
+  description: "Roberto Martínez Fisioterapia es tu clínica de confianza en Navarra, Madrid, especializada en rehabilitación de lesiones traumáticas y deportivas. Con años de experiencia, ofrecemos tratamientos personalizados de fisioterapia manual, punción seca, electroterapia y rehabilitación post-accidente. Valorados con 5 estrellas por nuestros pacientes, te acompañamos en cada etapa de tu recuperación con profesionalidad y cercanía.",
   colors: {
-    primary: "#C9A86C",      // Dorado elegante
-    secondary: "#2D2D2D",    // Gris sofisticado
-    accent: "#D4A574",       // Rosa champán
-    neutral: "#FAF8F5",      // Crema cálido
+    primary: "#2563EB",
+    secondary: "#1E293B",
+    accent: "#06B6D4",
+    neutral: "#F8FAFC"
   },
-
-  // === CONTACTO ===
-  phone: "629 61 04 71",
-  whatsapp: "+34629610471",
-  whatsappMessage: "Hola, me gustaría solicitar información sobre vuestros tratamientos de estética.",
-  email: "info@esteticacym.es",
-
-  // === UBICACIÓN ===
+  phone: "692 12 23 31",
+  whatsapp: "+34692122331",
+  whatsappMessage: "Hola, me gustaría solicitar información sobre vuestros tratamientos de fisioterapia.",
+  email: "",
   address: {
-    street: "C. Numancia, 40",
-    city: "Puertollano",
-    province: "Ciudad Real",
-    postalCode: "13500",
-    country: "España",
+    street: "C. de San Fermín, 34, Centro Sanitario, 31003 Pamplona, Navarra, España",
+    city: "Navarra",
+    province: "Madrid",
+    postalCode: "31003",
+    country: "España"
   },
-  googleMapsUrl: "https://maps.google.com/?q=C.+Numancia+40+Puertollano",
-  googleMapsEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3144.5!2d-4.1078!3d38.6872!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd6d1f1a8a8a8a8a%3A0x0!2sC.+Numancia%2C+40%2C+13500+Puertollano!5e0!3m2!1ses!2ses!4v1",
-  coordinates: { lat: 38.6872, lng: -4.1078 },
-
-  // === HORARIOS ===
+  googleMapsUrl: "https://maps.google.com/?cid=1431908516397937993&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+  googleMapsEmbed: "https://maps.google.com/maps?q=Roberto%20Mart%C3%ADnez%20Fisioterapia%20%4042.8099%2C-1.64293&z=16&output=embed",
+  coordinates: {
+    lat: 42.8099,
+    lng: -1.64293
+  },
   schedule: [
-    { days: "Lunes - Viernes", hours: "10:00 - 20:00" },
-    { days: "Sábado", hours: "Cerrado" },
-    { days: "Domingo", hours: "Cerrado" },
+    {
+      days: "lunes - viernes",
+      hours: "9:00–20:00"
+    },
+    {
+      days: "sábado - domingo",
+      hours: "Cerrado"
+    }
   ],
-
-  // === REDES SOCIALES ===
   social: {
-    instagram: "https://www.instagram.com/centrodeesteticacym/",
-    facebook: "https://www.facebook.com/centrodeesteticacym/",
-    linkedin: null as string | null,
-    tiktok: null as string | null,
+    instagram: null,
+    facebook: null,
+    linkedin: null,
+    tiktok: null
   },
-
-  // === RESEÑAS GOOGLE ===
   reviews: {
-    rating: 4.7,
-    count: 190,
-    url: "#",
+    rating: 5,
+    count: 15,
+    url: "https://maps.google.com/?cid=1431908516397937993&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     featured: [
       {
-        author: "Eva León",
+        author: "Íñigo Sánchez Valentín",
         rating: 5,
-        text: "Increíble trabajo de micropigmentación. El resultado es muy natural y el trato inmejorable. Sin duda volveré para más tratamientos.",
-        date: "hace 2 semanas",
+        text: "**Roberto es un profesional excepcional**\n\nTras sufrir una fractura de tibia y peroné, comencé el proceso de recuperación con Roberto ya que desde el servicio público no se me atendía con la premura necesaria para proceder a mi recuperación, pero gracias al trabajo y dedicación de Roberto la mejora ha sido más que notable.. Su profesionalidad, cercanía y conocimiento han sido clave en cada etapa de mi rehabilitación. Siempre atento a mis necesidades, adaptando los ejercicios a mi evolución, explicando cada paso con claridad y animándome a seguir adelante incluso en los momentos más duros.\n\nGracias a él no solo he recuperado movilidad y fuerza, sino también la confianza en mi cuerpo. Estoy profundamente agradecido por su implicación y compromiso. Sin duda, lo recomiendo al 100 % a cualquier persona que necesite una fisioterapia de calidad y un trato humano excepcional.",
+        date: "Hace 7 meses"
       },
       {
-        author: "Javier Padilla",
+        author: "Cinthya Maldonado",
         rating: 5,
-        text: "Excelente profesionalidad en todos los tratamientos. Las instalaciones son muy modernas y el ambiente muy relajante.",
-        date: "hace 1 mes",
+        text: "Roberto se ocupó de mi rehabilitación tras un accidente de coche hace ya varios años y desde entonces me ha tratado en diversas ocasiones. Es un gran profesional con muchos años de experiencia. Empecé a notar mejorías desde la primera sesión. Además es una persona muy amable y simpática, lo cual hace que las sesiones con él sean muy agradables y cómodas. Sin duda es un profesional al que volvería.",
+        date: "Hace 4 años"
       },
       {
-        author: "Melanie Ponce",
+        author: "Lorena Álvarez Urzaiz",
         rating: 5,
-        text: "Me encantó el resultado del microblading. Quedé muy satisfecha con el trabajo realizado. Muy recomendable.",
-        date: "hace 1 mes",
+        text: "Roberto es un excelente profesional. Ya me ha tocado ir en varias ocasiones y siempre me ha dado un hueco muy rápido, sobre todo cuando iba con urgencias. Se nota que sabe perfectamente lo que hace y los resultados son excelentes. Además, te hace sentir muy cómoda durante las sesiones. Trato muy agradable. Recomendable 100%. Gracias, Roberto, por los rescates con las cervicales.",
+        date: "Hace 3 semanas"
       },
       {
-        author: "María Teresa Salguero",
+        author: "Gloria Ma Iturralde Borda",
         rating: 5,
-        text: "El mejor centro de estética de Puertollano. Tratamientos de calidad y atención personalizada. Volveré seguro.",
-        date: "hace 2 meses",
+        text: "Es muy agradable y muy buen profesional; con gran conocimiento de los problemas que nos aquejan en fisioterapia y su mejor resolución. Yo estoy contenta y lo recomiendo sin duda 😊",
+        date: "Hace 9 meses"
       },
-    ],
+      {
+        author: "Iosune B.",
+        rating: 5,
+        text: "Sin duda de los mejores fisios de Pamplona. En una misma sesión te puede tratar con corrientes,agujas,masaje...lo que vea que necesites. Es un grandisimo profesional.",
+        date: "Hace 7 meses"
+      }
+    ]
   },
-
-  // === SERVICIOS ===
   services: [
     {
-      id: "micropigmentacion",
-      name: "Micropigmentación",
-      description: "Técnica avanzada de maquillaje semipermanente para cejas, labios y ojos. Resultados naturales y duraderos que realzan tu belleza.",
-      benefits: ["Resultados naturales", "Larga duración", "Mínimo mantenimiento"],
-      icon: "Sparkles",
+      id: "fisioterapia-manual",
+      name: "Fisioterapia Manual",
+      description: "Técnicas manuales especializadas aplicadas con años de experiencia para aliviar el dolor, mejorar la movilidad articular y tratar contracturas musculares. Adaptamos cada sesión a tu evolución personal, explicando cada paso con claridad para que entiendas tu proceso de recuperación.",
+      benefits: [
+        "Alivio del dolor desde la primera sesión",
+        "Mejora de la movilidad y flexibilidad articular",
+        "Tratamiento personalizado según tu evolución"
+      ],
+      icon: "Hand"
     },
     {
-      id: "microblading",
-      name: "Microblading de Cejas",
-      description: "Técnica pelo a pelo para cejas perfectamente definidas. Efecto hiperrealista que simula el vello natural.",
-      benefits: ["Efecto pelo a pelo", "Cejas definidas", "Aspecto natural"],
-      icon: "Feather",
+      id: "rehabilitacion-lesiones",
+      name: "Rehabilitación de Lesiones",
+      description: "Programas de rehabilitación personalizados para fracturas, accidentes de tráfico y lesiones traumáticas. Diseñamos ejercicios adaptados a cada etapa de tu recuperación, con seguimiento continuo para recuperar no solo la funcionalidad, sino también la confianza en tu cuerpo.",
+      benefits: [
+        "Recuperación completa de movilidad y fuerza",
+        "Ejercicios adaptados a tu evolución personal",
+        "Seguimiento y motivación en cada etapa"
+      ],
+      icon: "Activity"
     },
     {
-      id: "depilacion-laser",
-      name: "Depilación Láser",
-      description: "Eliminación definitiva del vello con tecnología láser de última generación. Tratamientos seguros y efectivos.",
-      benefits: ["Resultados permanentes", "Sin dolor", "Piel suave"],
-      icon: "Zap",
+      id: "puncion-seca",
+      name: "Punción Seca",
+      description: "Tratamiento efectivo con agujas para eliminar puntos gatillo miofasciales, contracturas profundas y dolor crónico. Técnica avanzada que combinamos con otros tratamientos según las necesidades específicas de cada paciente para resultados óptimos.",
+      benefits: [
+        "Eliminación de contracturas profundas",
+        "Alivio del dolor crónico muscular",
+        "Resultados visibles en pocas sesiones"
+      ],
+      icon: "Target"
     },
     {
-      id: "tratamientos-faciales",
-      name: "Tratamientos Faciales",
-      description: "Cuidados personalizados para cada tipo de piel. Hidratación profunda, antiedad y luminosidad para un rostro radiante.",
-      benefits: ["Piel rejuvenecida", "Hidratación profunda", "Luminosidad"],
-      icon: "Flower2",
+      id: "electroterapia",
+      name: "Electroterapia",
+      description: "Aplicación de corrientes eléctricas terapéuticas de última generación para acelerar la recuperación, reducir la inflamación y aliviar el dolor. Combinamos esta tecnología con otras técnicas en una misma sesión según lo que necesites.",
+      benefits: [
+        "Aceleración del proceso de recuperación",
+        "Reducción de inflamación y dolor",
+        "Tratamiento no invasivo y efectivo"
+      ],
+      icon: "Zap"
     },
     {
-      id: "tratamientos-corporales",
-      name: "Tratamientos Corporales",
-      description: "Tratamientos reductores, reafirmantes y anticelulíticos. Moldea tu silueta con las técnicas más avanzadas.",
-      benefits: ["Reduce centímetros", "Reafirma la piel", "Elimina celulitis"],
-      icon: "Heart",
+      id: "fisioterapia-deportiva",
+      name: "Fisioterapia Deportiva",
+      description: "Recuperación y prevención de lesiones deportivas con técnicas avanzadas. Tratamos desde sobrecargas musculares hasta lesiones más complejas, ayudándote a volver a tu actividad deportiva con seguridad y al máximo rendimiento.",
+      benefits: [
+        "Recuperación rápida de lesiones deportivas",
+        "Prevención de futuras lesiones",
+        "Vuelta segura a tu actividad física"
+      ],
+      icon: "Dumbbell"
     },
     {
-      id: "manicura-pedicura",
-      name: "Manicura y Pedicura",
-      description: "Cuidado completo de manos y pies con esmaltes de alta calidad. Uñas perfectas con diseños personalizados.",
-      benefits: ["Uñas perfectas", "Manos cuidadas", "Diseños exclusivos"],
-      icon: "Hand",
+      id: "tratamiento-cervicales",
+      name: "Tratamiento de Cervicales",
+      description: "Especialización en problemas cervicales, contracturas de cuello y dolor de espalda alta. Atendemos urgencias cervicales con rapidez, aplicando las técnicas más efectivas para tu alivio inmediato y recuperación duradera.",
+      benefits: [
+        "Alivio rápido del dolor cervical",
+        "Atención urgente cuando lo necesitas",
+        "Tratamiento específico y efectivo"
+      ],
+      icon: "Activity"
     },
     {
-      id: "extensiones-pestanas",
-      name: "Extensiones de Pestañas",
-      description: "Mirada impactante con extensiones de pestañas pelo a pelo. Efecto natural o dramático según tu preferencia.",
-      benefits: ["Mirada intensa", "Efecto natural", "Sin máscara"],
-      icon: "Eye",
+      id: "masaje-terapeutico",
+      name: "Masaje Terapéutico",
+      description: "Masajes terapéuticos especializados que combinamos con otras técnicas según tus necesidades. Tratamiento efectivo para contracturas, tensión muscular y mejora de la circulación, siempre en un ambiente cómodo y agradable.",
+      benefits: [
+        "Eliminación de tensiones y contracturas",
+        "Mejora de la circulación sanguínea",
+        "Sesiones cómodas y agradables"
+      ],
+      icon: "Hand"
     },
     {
-      id: "maquillaje-profesional",
-      name: "Maquillaje Profesional",
-      description: "Maquillaje para eventos especiales, novias y sesiones fotográficas. Realza tu belleza para cada ocasión.",
-      benefits: ["Look personalizado", "Alta duración", "Acabado profesional"],
-      icon: "Palette",
-    },
+      id: "tratamiento-combinado",
+      name: "Tratamiento Combinado",
+      description: "En una misma sesión combinamos las técnicas que necesites: corrientes, agujas, masaje o movilizaciones. Enfoque integral y personalizado que maximiza los resultados de cada sesión según tu problema específico.",
+      benefits: [
+        "Múltiples técnicas en una sesión",
+        "Tratamiento integral y personalizado",
+        "Resultados óptimos y más rápidos"
+      ],
+      icon: "Heart"
+    }
   ],
-
-  // === PROCESO ===
   process: [
     {
       step: 1,
-      title: "Contacta",
-      description: "Solicita tu cita de consulta inicial por teléfono o WhatsApp",
+      title: "Contacta con Nosotros",
+      description: "Llámanos al 692 12 23 31 o escríbenos por WhatsApp. Si vienes con urgencias, te daremos hueco lo más rápido posible para que no tengas que esperar con dolor."
     },
     {
       step: 2,
-      title: "Consulta",
-      description: "Analizamos tus necesidades y diseñamos el tratamiento ideal para ti",
+      title: "Valoración Personalizada",
+      description: "Evaluamos tu estado físico, escuchamos tu historia y analizamos tu problema con detalle. Diseñamos un plan de tratamiento específico adaptado a tus necesidades y objetivos de recuperación."
     },
     {
       step: 3,
-      title: "Tratamiento",
-      description: "Realizamos el tratamiento con las técnicas más avanzadas y productos de calidad",
+      title: "Tratamiento Adaptado",
+      description: "Aplicamos las técnicas más adecuadas en cada sesión: masaje, punción seca, electroterapia o corrientes, según lo que necesites. Te explicamos cada paso con claridad y adaptamos los ejercicios a tu evolución."
     },
     {
       step: 4,
-      title: "Resultados",
-      description: "Disfruta de resultados espectaculares y un seguimiento personalizado",
-    },
+      title: "Seguimiento y Recuperación",
+      description: "Te acompañamos en todo el proceso con seguimiento continuo, animándote en los momentos duros hasta que recuperes completamente tu movilidad, fuerza y confianza en tu cuerpo."
+    }
   ],
-
-  // === POR QUÉ ELEGIRNOS ===
   whyUs: [
     {
-      title: "Especialistas en Micropigmentación",
-      description: "Técnicas avanzadas de micropigmentación y microblading con resultados naturales y duraderos",
-      icon: "Award",
+      title: "Valoración 5 Estrellas en Google",
+      description: "Nuestros 15 pacientes en Google nos avalan con la máxima puntuación. Destacan nuestra profesionalidad, los resultados excelentes desde las primeras sesiones y el trato humano excepcional que hace cada visita cómoda y agradable.",
+      icon: "Award"
     },
     {
-      title: "Tecnología de Vanguardia",
-      description: "Equipos de última generación para tratamientos más efectivos y seguros",
-      icon: "Cpu",
+      title: "Años de Experiencia Contrastada",
+      description: "Profesional con muchos años de experiencia en rehabilitación de lesiones traumáticas, accidentes y problemas musculares complejos. Conocimiento profundo que se nota en cada tratamiento y en la capacidad de adaptarse a cada caso particular.",
+      icon: "CheckCircle"
     },
     {
-      title: "Atención Personalizada",
-      description: "Cada clienta recibe un tratamiento único adaptado a sus necesidades y deseos",
-      icon: "UserCheck",
+      title: "Atención Rápida y Personalizada",
+      description: "Te damos hueco rápido, especialmente cuando vienes con urgencias. No tendrás que esperar semanas con dolor. Cada tratamiento es completamente personalizado, adaptando ejercicios y técnicas a tu evolución específica en cada sesión.",
+      icon: "Clock"
     },
     {
-      title: "Valoración 4.7 Estrellas",
-      description: "190 clientas satisfechas nos avalan con excelentes valoraciones en Google",
-      icon: "Star",
-    },
+      title: "Implicación Real en tu Recuperación",
+      description: "No solo tratamos tu lesión, te acompañamos en todo el proceso explicando cada paso, animándote en los momentos duros y celebrando tus avances. Nuestro compromiso es que recuperes no solo movilidad y fuerza, sino también la confianza en tu cuerpo.",
+      icon: "Heart"
+    }
   ],
-
-  // === EQUIPO ===
   team: [
     {
-      name: "Centro Estética CyM",
-      role: "Especialistas en Micropigmentación",
+      name: "Roberto Martínez",
+      role: "Fisioterapeuta",
       image: "/images/team/placeholder.jpg",
-      bio: "Profesionales apasionadas por la belleza y el cuidado personal. Con años de experiencia en micropigmentación, microblading y tratamientos estéticos, nos dedicamos a realzar la belleza natural de cada clienta.",
-    },
+      bio: "Profesionales apasionados por la fisioterapia y la rehabilitación. En Roberto Martínez Fisioterapia nos dedicamos a devolver la calidad de vida a nuestros pacientes con tratamientos personalizados y tecnología avanzada."
+    }
   ],
-
-  // === GALERÍA ===
   gallery: [
-    { src: "/images/gallery/local-fuera.webp", alt: "Fachada del Centro Estética CyM" },
-    { src: "/images/gallery/local-dentro.webp", alt: "Interior del centro - Recepción" },
-    { src: "/images/gallery/clinica-dentro1.webp", alt: "Sala de tratamientos" },
+    {
+      src: "/images/hero.webp",
+      alt: "Roberto Martínez Fisioterapia - Imagen 1"
+    },
+    {
+      src: "/images/gallery/2.webp",
+      alt: "Roberto Martínez Fisioterapia - Imagen 2"
+    },
+    {
+      src: "/images/gallery/3.webp",
+      alt: "Roberto Martínez Fisioterapia - Imagen 3"
+    }
   ],
-
-  // === FAQ ===
   faq: [
     {
-      question: "¿Cuánto dura la micropigmentación?",
-      answer: "La micropigmentación puede durar entre 1 y 3 años dependiendo del tipo de piel, cuidados posteriores y la zona tratada. Ofrecemos retoques para mantener el resultado óptimo.",
+      question: "¿Cuánto dura una sesión de fisioterapia?",
+      answer: "En Roberto Martínez Fisioterapia las sesiones tienen una duración adecuada para aplicar todas las técnicas que necesites. Podemos combinar en una misma sesión masaje, punción seca, electroterapia o corrientes según tu problema específico. El tiempo se ajusta a tus necesidades para garantizar resultados óptimos en cada visita."
     },
     {
-      question: "¿Es doloroso el microblading de cejas?",
-      answer: "El procedimiento es prácticamente indoloro gracias a la aplicación de crema anestésica tópica. La mayoría de clientas describen la sensación como un ligero cosquilleo.",
+      question: "¿Cuándo notaré mejoría?",
+      answer: "Muchos de nuestros pacientes notan mejorías desde la primera sesión, especialmente en casos de contracturas, dolor cervical o problemas musculares agudos. En lesiones más complejas como fracturas o rehabilitaciones post-accidente, la mejoría es progresiva y notable sesión tras sesión. Te explicaremos tu evolución esperada durante la valoración inicial."
     },
     {
-      question: "¿Cuántas sesiones necesito para la depilación láser?",
-      answer: "Generalmente se necesitan entre 6 y 8 sesiones espaciadas cada 4-6 semanas para obtener resultados óptimos. El número exacto depende del tipo de piel y vello.",
+      question: "¿Atendéis urgencias?",
+      answer: "Sí, en Roberto Martínez Fisioterapia entendemos que el dolor no espera. Hacemos todo lo posible por darte hueco rápido, sobre todo cuando vienes con urgencias como bloqueos cervicales, lumbalgias agudas o lesiones que requieren atención inmediata. Llámanos y te atenderemos lo antes posible."
     },
     {
-      question: "¿Qué cuidados necesito después de un tratamiento facial?",
-      answer: "Recomendamos evitar el sol directo, usar protección solar SPF50 y seguir la rutina de cuidados que te indicamos según tu tipo de piel.",
+      question: "¿Qué lesiones tratáis con más frecuencia?",
+      answer: "Tenemos amplia experiencia en rehabilitación de fracturas, lesiones por accidentes de tráfico, problemas cervicales, contracturas musculares, lesiones deportivas y dolores crónicos. Cada tratamiento es personalizado y adaptado a tu evolución. Nuestros pacientes destacan especialmente nuestra efectividad en rehabilitaciones traumáticas y problemas cervicales."
     },
     {
-      question: "¿Ofrecéis tratamientos para novias?",
-      answer: "Sí, tenemos packs especiales para novias que incluyen tratamientos faciales, maquillaje de prueba y el día de la boda, manicura y más.",
+      question: "¿Qué técnicas utilizáis en las sesiones?",
+      answer: "En Roberto Martínez Fisioterapia aplicamos un enfoque integral combinando fisioterapia manual, punción seca, electroterapia, corrientes terapéuticas y masaje especializado. En una misma sesión podemos utilizar varias técnicas según lo que tu cuerpo necesite en ese momento. Esta versatilidad nos permite obtener mejores resultados y acelerar tu recuperación."
     },
     {
-      question: "¿Las extensiones de pestañas dañan mis pestañas naturales?",
-      answer: "No, cuando se aplican correctamente por profesionales cualificados, las extensiones no dañan las pestañas naturales. Usamos adhesivos de alta calidad y técnicas seguras.",
+      question: "¿Cómo puedo pedir cita?",
+      answer: "Puedes solicitar tu cita llamando directamente al 692 12 23 31 o escribiéndonos por WhatsApp al mismo número. Te atenderemos personalmente para encontrar el mejor horario para ti y resolver cualquier duda que tengas antes de tu primera visita."
     },
     {
-      question: "¿Cuánto dura una sesión de tratamiento facial?",
-      answer: "Dependiendo del tratamiento, las sesiones duran entre 45 y 90 minutos. Incluimos tiempo para la consulta inicial y recomendaciones personalizadas.",
+      question: "¿Trabajáis con seguros médicos?",
+      answer: "Muchos de nuestros pacientes acuden a Roberto Martínez Fisioterapia porque necesitan atención más rápida y personalizada que la que ofrece el servicio público. Consúltanos sobre tu situación particular y te informaremos sobre las opciones disponibles. Lo importante es que recibas el tratamiento que necesitas con la premura adecuada."
     },
     {
-      question: "¿Necesito cita previa?",
-      answer: "Sí, recomendamos siempre reservar cita previa para garantizar la disponibilidad y poder dedicarte el tiempo que mereces. Puedes reservar por teléfono o WhatsApp.",
-    },
+      question: "¿Por qué os recomiendan vuestros pacientes?",
+      answer: "Nuestros pacientes valoran especialmente tres aspectos: la profesionalidad y años de experiencia, el trato humano cercano y amable que hace las sesiones muy cómodas, y los resultados excelentes que obtienen. Con 5 estrellas en Google y 15 reseñas, destacan que recuperan no solo movilidad sino también la confianza en su cuerpo gracias a nuestro compromiso e implicación real en cada caso."
+    }
   ],
-
-  // === SEO ===
   seo: {
-    titleTemplate: "%s | Centro Estética CyM - Belleza en Puertollano",
-    defaultTitle: "Centro Estética CyM | Tu Centro de Belleza en Puertollano",
-    defaultDescription: "Centro de estética en Puertollano especializado en micropigmentación, microblading, depilación láser y tratamientos faciales. Profesionales cualificados. Cita previa: 629 61 04 71.",
+    titleTemplate: "%s | Roberto Martínez Fisioterapia",
+    defaultTitle: "Roberto Martínez Fisioterapia en Navarra, Madrid",
+    defaultDescription: "Fisioterapia especializada en Navarra, Madrid. Rehabilitación de lesiones, punción seca, electroterapia y tratamiento cervical. 5⭐ en Google. Atención rápida. ☎️ 692 12 23 31",
     keywords: [
-      "centro estética Puertollano",
-      "micropigmentación Puertollano",
-      "microblading cejas Puertollano",
-      "depilación láser Puertollano",
-      "tratamientos faciales Puertollano",
-      "extensiones pestañas Puertollano",
-      "maquillaje profesional",
-      "manicura pedicura",
-      "tratamientos corporales",
-      "belleza Puertollano",
-      "Centro Estética CyM",
-      "estética Ciudad Real",
+      "fisioterapia Navarra",
+      "fisioterapeuta Navarra Madrid",
+      "Roberto Martínez Fisioterapia",
+      "rehabilitación lesiones Navarra",
+      "punción seca Navarra",
+      "fisioterapia deportiva Navarra",
+      "tratamiento cervicales Navarra",
+      "electroterapia Navarra",
+      "fisioterapia accidentes Navarra",
+      "fisio Navarra urgencias",
+      "rehabilitación fracturas Navarra",
+      "fisioterapia manual Navarra Madrid"
     ],
-    ogImage: "/og-image.jpg",
+    ogImage: "/og-image.jpg"
   },
-
-  // === LEGAL ===
   legal: {
-    companyName: "Centro Estética CyM",
+    companyName: "Roberto Martínez Fisioterapia",
     cif: "",
-    registeredAddress: "C. Numancia, 40, 13500 Puertollano, Ciudad Real",
+    registeredAddress: "C. de San Fermín, 34, Centro Sanitario, 31003 Pamplona, Navarra, España, Navarra, Madrid"
   },
-
-  // === UI COPY (driven by clinic type) ===
-  heroHeadline: ["Tu Centro de", "Belleza", "en Puertollano"],
-  heroDescription: "Realza tu belleza natural con tratamientos de micropigmentación, microblading y estética avanzada. Profesionales cualificadas y tecnología de vanguardia.",
-  specialty: "Micropigmentación",
-  ctaLabel: "Realza tu Belleza",
-  ctaHeadline: "¿Lista para brillar?",
-  ctaDescription: "Da el primer paso hacia tu mejor versión. Pide tu cita ahora y nuestro equipo te asesorará de forma personalizada.",
-  statsLabel: "Clientas",
-  schemaType: "BeautySalon",
+  heroHeadline: [
+    "Tu Centro de",
+    "Fisioterapia",
+    "en Navarra"
+  ],
+  heroDescription: "En Roberto Martínez Fisioterapia te ayudamos a recuperar tu movilidad y confianza tras lesiones, accidentes o problemas musculares. Ofrecemos atención rápida, tratamientos personalizados y seguimiento continuo hasta tu completa recuperación. Con 5 estrellas en Google, nuestros pacientes avalan nuestra experiencia y trato humano excepcional.",
+  specialty: "Rehabilitación de lesiones traumáticas",
+  ctaLabel: "Tu Recuperación",
+  ctaHeadline: "¿Listo para recuperar tu movilidad y calidad de vida?",
+  ctaDescription: "Solicita tu cita de valoración y comienza tu proceso de recuperación con un equipo que se implica de verdad en tu mejoría. Atendemos urgencias con rapidez.",
+  statsLabel: "Pacientes",
+  schemaType: "PhysicalTherapy",
   sectionCopy: {
     servicesLabel: "Nuestros Servicios",
     servicesTitle: "Tratamientos especializados",
-    servicesDescription: "Técnicas avanzadas de estética y belleza para realzar tu imagen y cuidar de ti.",
+    servicesDescription: "Soluciones profesionales adaptadas a tus necesidades de salud.",
     processLabel: "Cómo Trabajamos",
-    processTitle: "Tu camino hacia la belleza en 4 pasos",
+    processTitle: "Tu camino hacia la recuperación en 4 pasos",
     processDescription: "Un proceso simple y transparente diseñado para tu comodidad.",
     whyUsLabel: "Por Qué Elegirnos",
-    whyUsTitle: "Tu belleza, nuestra pasión",
-    whyUsDescription: "Combinamos experiencia, las mejores técnicas y un trato personalizado para realzar tu belleza natural.",
+    whyUsTitle: "Tu salud, nuestra prioridad",
+    whyUsDescription: "Combinamos experiencia, las mejores técnicas y un trato personalizado para cuidar de tu salud.",
     reviewsLabel: "Opiniones",
-    reviewsTitle: "Lo que dicen nuestras clientas",
+    reviewsTitle: "Lo que dicen nuestros pacientes",
     galleryLabel: "Instalaciones",
-    galleryTitle: "Conoce nuestro centro",
-    galleryDescription: "Un espacio diseñado para tu bienestar y relajación",
+    galleryTitle: "Conoce nuestra clínica",
+    galleryDescription: "Un espacio diseñado para tu bienestar y recuperación",
     faqLabel: "FAQ",
     faqTitle: "Preguntas frecuentes",
-    faqDescription: "Resolvemos las dudas más comunes de nuestras clientas.",
+    faqDescription: "Resolvemos las dudas más comunes de nuestros pacientes.",
     locationLabel: "Ubicación",
     locationTitle: "Cómo llegar",
     teamLabel: "Nuestro Equipo",
-    teamTitle: "Profesionales especializadas",
-    teamDescription: "Experiencia y pasión al servicio de tu belleza",
-  },
+    teamTitle: "Profesionales especializados",
+    teamDescription: "Experiencia y dedicación al servicio de tu salud"
+  }
 }
 
 export type Clinic = typeof clinic
